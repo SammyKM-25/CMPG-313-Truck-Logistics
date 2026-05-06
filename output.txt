@@ -1,0 +1,67 @@
+============================================================
+A* SEARCH - TRUCK LOGISTICS ROUTE OPTIMIZATION
+============================================================
+
+Start: Disaneng
+Goal: Coligny
+Heuristic h(Coligny): 0
+
+------------------------------------------------------------
+
+[SUCCESS] OPTIMAL ROUTE FOUND!
+  Route: Disaneng -> Mahikeng -> Slurry -> Lichtenburg -> Coligny
+  Total Distance: 113 km
+  Cities visited: 5
+
+------------------------------------------------------------
+STEP-BY-STEP A* CALCULATION:
+------------------------------------------------------------
+
+Step 1: Disaneng -> Mahikeng
+  Travel cost (g)     : 45 km
+  Cumulative g        : 45 km
+  Heuristic h(Mahikeng): 50
+  f-cost = g + h      : 45 + 50 = 95
+
+Step 2: Mahikeng -> Slurry
+  Travel cost (g)     : 20 km
+  Cumulative g        : 65 km
+  Heuristic h(Slurry): 45
+  f-cost = g + h      : 65 + 45 = 110
+
+Step 3: Slurry -> Lichtenburg
+  Travel cost (g)     : 28 km
+  Cumulative g        : 93 km
+  Heuristic h(Lichtenburg): 20
+  f-cost = g + h      : 93 + 20 = 113
+
+Step 4: Lichtenburg -> Coligny
+  Travel cost (g)     : 20 km
+  Cumulative g        : 113 km
+  Heuristic h(Coligny): 0
+  f-cost = g + h      : 113 + 0 = 113
+
+============================================================
+TRUCK SIMULATION STARTED
+============================================================
+
+Truck is traveling...
+
+[TRUCK] Now at: Disaneng
+[TRUCK] Now at: Mahikeng
+[TRUCK] Now at: Slurry
+[TRUCK] Now at: Lichtenburg
+[TRUCK] Now at: Coligny
+
+============================================================
+DESTINATION REACHED!
+============================================================
+
+JOURNEY SUMMARY:
+----------------------------------------
+Visited Order (explored): ['Disaneng', 'Mnabatho', 'Mahikeng', 'Bakerville', 'Mmabatho', 'Slurry', 'Lichtenburg', 'Coligny']
+Optimal Path (taken): Disaneng -> Mahikeng -> Slurry -> Lichtenburg -> Coligny
+Total Cost: 113 km
+============================================================
+
+============================================================
